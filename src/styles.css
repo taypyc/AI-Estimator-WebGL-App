@@ -1,0 +1,294 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #040814;
+  color: #e8f2ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #13203f 0%, #040814 60%);
+}
+
+.app-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+.muted {
+  color: #adc2df;
+}
+
+.error-banner {
+  border: 1px solid #d1526d;
+  background: rgba(209, 82, 109, 0.13);
+  color: #ffd5de;
+  border-radius: 10px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.stepper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.step {
+  border: 1px solid #32456a;
+  border-radius: 12px;
+  background: #0a1326;
+  color: #dfeaff;
+  padding: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.step:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.step--active {
+  border-color: #68d3ff;
+  box-shadow: 0 0 0 1px #68d3ff;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1rem;
+}
+
+.panel,
+.right {
+  border: 1px solid #283755;
+  border-radius: 14px;
+  background: rgba(5, 11, 24, 0.8);
+  padding: 1rem;
+}
+
+.dropzone {
+  border: 2px dashed #3d4f73;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  margin: 1rem 0;
+  cursor: pointer;
+}
+
+.dropzone--active {
+  border-color: #68d3ff;
+  background: rgba(104, 211, 255, 0.08);
+}
+
+.file-meta {
+  margin-bottom: 0.75rem;
+}
+
+.file-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 180px;
+  overflow: auto;
+}
+
+.file-list li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #1d2a43;
+  padding: 0.5rem 0;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.75rem 0;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid #1b2a46;
+  padding: 0.6rem;
+  text-align: left;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.button {
+  border: 1px solid #68d3ff;
+  border-radius: 10px;
+  background: #14325a;
+  color: #eff7ff;
+  padding: 0.55rem 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button--ghost {
+  border-color: #5574a8;
+  background: #0e1931;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-row {
+  margin: 0.8rem 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+select {
+  width: 100%;
+  padding: 0.55rem;
+  border-radius: 8px;
+  border: 1px solid #3c5077;
+  background: #0a1429;
+  color: #e8f2ff;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.notice {
+  padding: 0.7rem;
+  border-radius: 10px;
+  background: rgba(104, 211, 255, 0.1);
+  border: 1px solid rgba(104, 211, 255, 0.25);
+}
+
+.actions {
+  display: flex;
+  gap: 0.7rem;
+  margin-top: 0.7rem;
+}
+
+.job {
+  margin-top: 0.8rem;
+  padding: 0.7rem;
+  border: 1px solid #2d3f62;
+  border-radius: 10px;
+  background: rgba(11, 20, 38, 0.7);
+}
+
+.job__header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.45rem;
+}
+
+.job__status {
+  text-transform: capitalize;
+}
+
+.job__status--running {
+  color: #68d3ff;
+}
+
+.job__status--queued {
+  color: #ffd166;
+}
+
+.job__status--completed {
+  color: #88f2b6;
+}
+
+.job__status--failed {
+  color: #ff879f;
+}
+
+.job__bar {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #192946;
+  overflow: hidden;
+  margin-bottom: 0.4rem;
+}
+
+.job__bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #57bdff, #8af5b8);
+}
+
+a {
+  color: #8ad4ff;
+}
+
+.viewer {
+  width: 100%;
+  height: 450px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #263859;
+}
+
+.timeline {
+  margin-top: 1rem;
+}
+
+.simulation {
+  margin: 1rem 0;
+}
+
+.simulation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 1rem;
+}
+
+.timeline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 260px;
+  overflow: auto;
+}
+
+.timeline-list li {
+  border-bottom: 1px solid #1b2a46;
+  padding: 0.65rem 0;
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .viewer {
+    height: 360px;
+  }
+
+  .simulation-grid {
+    grid-template-columns: 1fr;
+  }
+}
